@@ -1,0 +1,25 @@
+# Rust build artifacts
+/target/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+
+# Debug outputs
+*.dmp
+core
+
+# OS
+thumbs.db
+.DS_Store
+
+# Generated documentation
+/docs/generated/
